@@ -1,0 +1,15 @@
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+
+# OS / editor
+.DS_Store
+*.log
+
+# Local revived-repo work area (clones under analysis — never committed)
+.scratch/
+*.tgz
+
+# IMPORTANT (Kiroween rules): .kiro MUST be committed — never ignore it.
+!.kiro/
